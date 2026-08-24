@@ -1,11 +1,9 @@
 # Language Model Harness from Scratch
 
-## 📓 Notebook
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ranjani-cse/language_model_harness/blob/main/LanguageModel_Harness.ipynb)
 
----
 
-## 📊 Part 1: Seven Numbers
+## 📊 Part 1: Seven Numbers[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ranjani-cse/language_model_harness/blob/main/LanguageModel_Harness.ipynb)
+
 
 | # | Requirement | Your Value | Explanation |
 |---|-------------|------------|-------------|
