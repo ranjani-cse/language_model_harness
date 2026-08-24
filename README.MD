@@ -45,6 +45,5 @@
 
 ---
 
-## 🔗 Links
-- **Notebook**: https://colab.research.google.com/github/ranjani-cse/language_model_harness/blob/main/notebook.ipynb
+- **Notebook**: https://colab.research.google.com/github/ranjani-cse/language_model_harness/blob/main/LanguageModel_Harness.ipynb## 🔗 Links
 - **GitHub Repo**: https://github.com/ranjani-cse/language_model_harness
